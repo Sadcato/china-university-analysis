@@ -1,0 +1,13 @@
+{
+  "data_scope": "教育部2024年全国普通高等学校名单为主体，港澳台不纳入统计；军队985/双一流院校按优质资源口径补充",
+  "double_first_class_version": "2022 第二轮双一流口径",
+  "population_year": 2020,
+  "total_universities": 2869,
+  "province_count": 31,
+  "top_province_total": "河南",
+  "top_province_total_count": 174,
+  "top_province_elite": "北京",
+  "top_province_elite_count": 33,
+  "gini_total_universities": 0.2776059996177155,
+  "gini_double_first_class": 0.5597722960151802
+}

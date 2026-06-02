@@ -1,0 +1,10 @@
+﻿metric,value,description
+gini_total_universities,0.2776059996177155,各省高校总量基尼系数
+gini_double_first_class,0.5597722960151802,各省双一流高校数量基尼系数
+gini_universities_per_10m_people,0.13762100125585588,每千万人高校数基尼系数
+hhi_total_universities,0.039933491763798575,高校总量 HHI 集中度
+cv_total_universities,0.4877891395651974,高校总量变异系数
+theil_total_universities,0.13490517564972726,高校总量泰尔指数
+theil_between_regions,0.03561957692814756,高校总量区域间泰尔贡献
+theil_within_regions,0.09928559872157966,高校总量区域内泰尔贡献
+theil_double_first_class,0.6070975560463503,双一流高校泰尔指数
